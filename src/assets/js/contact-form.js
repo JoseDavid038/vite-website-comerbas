@@ -22,20 +22,21 @@ function loadComponent(tag, file, callback = null){
 
 
 
-function changeTitle(){
-   const titleForm = document.querySelector('.js-title-form');
-   const paragraphForm = document.querySelector('.js-paragraph-form');
+function changeTitle() {
+  const titleForm = document.querySelector('.js-title-form');
+  const paragraphForm = document.querySelector('.js-paragraph-form');
+  const path = window.location.pathname;
 
-   if (window.location.pathname.includes("ips.html")){
+  if (path.includes("ips.html")) {
     titleForm.textContent = "Mejora la salud ocupacional en tu empresa";
     paragraphForm.textContent = "Contáctanos, estamos aquí para brindarte el mejor servicio.";
-   }else if (window.location.pathname.includes("index.html")){
+  } else if (path === "/" || path.endsWith("/") || path.includes("index.html")) {
     titleForm.textContent = "Estamos para ayudarte";
     paragraphForm.textContent = "Contáctanos. Nos hace felices poder ayudarte en lo que necesites.";
-   }else{
+  } else {
     titleForm.textContent = "Impulsa el bienestar de tu empresa";
     paragraphForm.textContent = "Contáctanos, estamos aquí para brindarte el mejor servicio.";
-   }
+  }
 }
 
 let recaptchaWidgetId = null;
