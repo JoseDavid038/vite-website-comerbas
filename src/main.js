@@ -14,6 +14,7 @@ import "./assets/js/sections-fixed.js";
 import "./assets/js/swiper-bundle.min.js";
 import "./assets/js/modal-main.js";
 
+
 import "./assets/css/variables.css";
 import "./assets/css/header-footer.css";
 import "./assets/css/hero.css";
