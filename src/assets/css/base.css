@@ -110,12 +110,77 @@ img {
   cursor: pointer;
 }
 
-/* .button:hover{
-  box-shadow: 0 8px 32px hsla(152, 94%, 30%);
-  color: var(--white-color);
-} */
+/* ==========================================
+   1. BOTÓN TEXTO/ENLACE (Servicios en Línea)
+   ========================================== */
+.online-services-button-show {
+  transition: color 0.3s ease, transform 0.2s ease;
+}
 
-/* html, body {
-  max-width: 100%;
-  overflow-x: hidden;
-} */
+.online-services-button-show:hover {
+  color: #008f44;
+  transform: translateY(-2px);
+}
+
+/* ==========================================
+   2. BOTONES PRIMARIOS (Tienda en Línea, Afíliate Ahora, Solicita tus bonos)
+   ========================================== */
+/* Regla general para botones sólidos con clase .button */
+.button,
+.button--menu,
+.button--section {
+  transition: background-color 0.3s ease, box-shadow 0.3s ease, transform 0.2s ease;
+}
+
+/* 1. Efecto hover general (Excluye el botón de empresas .button__slider-e) */
+.button:not(.button__slider-e):not(.dropdown__button2):hover,
+.button--menu:hover,
+.button--section:hover {
+  background-color: #008f44; /* Oscurece el verde */
+  box-shadow: 0 6px 16px rgba(0, 166, 80, 0.28);
+  transform: translateY(-2px);
+}
+
+/* 2. Efecto hover específico para el botón blanco sobre fondo azul (.button__slider-e) */
+.button__slider-e:hover {
+  background-color: #ffffff; /* Mantiene el fondo blanco */
+  color: var(--primary-color); /* Cambia el color del texto si lo deseas */
+  box-shadow: 0 6px 20px rgba(255, 255, 255, 0.25); /* Sombra clara/brillante */
+  transform: translateY(-2px);
+}
+
+
+/* Transición para la flecha dentro del botón de empresas */
+.button__slider-e:hover i {
+  transform: translateX(4px);
+}
+
+/* Transición específica para la flecha dentro del botón */
+.button i,
+.button--section i {
+  transition: transform 0.2s ease;
+}
+
+.button:hover i,
+.button--section:hover i {
+  transform: translateX(4px); /* Desplaza la flecha a la derecha */
+}
+
+/* ==========================================
+   3. BOTONES SECUNDARIOS OUTLINE (¡Solicítalo Ahora!)
+   ========================================== */
+.button--services {
+  transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease, transform 0.2s ease;
+}
+
+.button--services:hover {
+  background-color: var(--button-bg2); /* Se rellena del verde/azul corporativo */
+  color: var(--white-color);           /* Texto pasa a blanco */
+  border-color: var(--button-bg2);
+  box-shadow: 0 4px 12px rgba(0, 166, 80, 0.2);
+  transform: translateY(-2px);
+}
+
+.button--services:hover i {
+  transform: translateX(4px);
+}

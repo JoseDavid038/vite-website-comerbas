@@ -80,14 +80,33 @@ function setupForm() {
         return;
       }
 
+      // 1. Obtener la referencia al botón de envío y guardar su contenido original
+      const submitBtn = form.querySelector('button[type="submit"]');
+      const originalBtnText = submitBtn.innerHTML;
+
+      // 2. Bloquear botón y cambiar texto a estado de carga
+      submitBtn.disabled = true;
+      submitBtn.style.opacity = "0.7";
+      submitBtn.style.cursor = "not-allowed";
+      submitBtn.innerHTML = 'Enviando... <i class="ri-loader-4-line ri-spin"></i>';
+
+      // 3. Petición a EmailJS
       emailjs.sendForm('service_n3ikulq', 'template_zdq9of5', this, 'K0jm7Mkr3VCbKfM0l')
         .then(() => {
-          showModal(); // Dispara la apertura del modal
+          showModal();
           form.reset();
           if (typeof grecaptcha !== "undefined") grecaptcha.reset();
-        }, (error) => {
+        })
+        .catch((error) => {
           console.error('Error al enviar el mensaje:', error);
           alert('Ocurrió un error. Inténtalo de nuevo.');
+        })
+        .finally(() => {
+          // 4. Restaurar el botón al finalizar (éxito o error)
+          submitBtn.disabled = false;
+          submitBtn.style.opacity = "1";
+          submitBtn.style.cursor = "pointer";
+          submitBtn.innerHTML = originalBtnText;
         });
     });
 
