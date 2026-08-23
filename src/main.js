@@ -13,6 +13,7 @@ import "./assets/js/faqs.js";
 import "./assets/js/sections-fixed.js";
 import "./assets/js/swiper-bundle.min.js";
 import "./assets/js/modal-main.js";
+import "./assets/js/modal-credits.js";
 
 
 import "./assets/css/variables.css";

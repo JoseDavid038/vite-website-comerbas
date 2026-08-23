@@ -1,0 +1,38 @@
+<!-- Modal de Redirección de Créditos -->
+<div id="credit-redirect-modal" class="modal-overlay hidden">
+  <div class="modal-card">
+    
+    <!-- Botón X de cerrar (Reutilizando tu clase existente) -->
+    <button id="credit-close-x-btn" type="button" class="modal-close-x" aria-label="Cerrar modal">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+        <line x1="18" y1="6" x2="6" y2="18"></line>
+        <line x1="6" y1="6" x2="18" y2="18"></line>
+      </svg>
+    </button>
+
+    
+      <a href="index.html">
+        <img src="images/company-logo.webp" alt="Logo Comerbas" class="logo">
+      </a>
+    
+    
+    <h3 class="modal-title">¡Estás a un paso!</h3>
+    <p class="modal-message" style="margin-bottom: 12px;">A continuación serás redirigido a nuestra plataforma de créditos.<br> <strong style="color: var(--background-dark-blue);">Ingresa tu número de documento y sigue las instrucciones.</strong></p>
+    <a href="index.html">
+        <img src="images/credito-interfaz.webp" alt="imagen app creditos" class="logo">
+      </a>
+    <!-- Nota informativa destacada -->
+    <div class="credit-warning-box">
+      <span class="warning-title"> Si al ingresar a la plataforma te aparece este mensaje:<br> "Documento no habilitado"</span>
+      <a href="index.html">
+        <img src="images/doc-no-habilitado.webp" alt="imagen app creditos" class="error">
+      </a>
+      <span class="warning-title">Deberás solicitar autorización al área de Gestión Humana de tu empresa para que tramiten tu activación.</span>
+    </div>
+    
+    <!-- Botón de redirección (Reemplaza la URL por la de tu plataforma) -->
+    <a href="https://creditrequest.comerbas.com/" target="_blank" id="credit-proceed-btn" class="modal-btn" style="text-decoration: none; display: inline-flex; align-items: center; justify-content: center; column-gap: 8px;">
+      Ir a la plataforma <i class="ri-external-link-line"></i>
+    </a>
+  </div>
+</div>
