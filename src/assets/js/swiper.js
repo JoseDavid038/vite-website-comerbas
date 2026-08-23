@@ -3,7 +3,10 @@
 import Swiper from 'swiper/bundle';
 import { Navigation, Pagination } from 'swiper/modules';
 // import Swiper and modules styles
-import 'swiper/css/bundle';
+// Importar estilos de Swiper directamente desde node_modules
+import 'swiper/css';
+import 'swiper/css/navigation';
+import 'swiper/css/pagination';
 
 
   const swiper = new Swiper(".mySwiper", {

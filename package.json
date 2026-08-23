@@ -17,6 +17,6 @@
   "dependencies": {
     "@emailjs/browser": "^4.4.1",
     "emailjs-com": "^3.2.0",
-    "swiper": "^11.2.6"
+    "swiper": "^14.1.0"
   }
 }
