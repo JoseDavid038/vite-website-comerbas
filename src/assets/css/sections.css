@@ -58,6 +58,15 @@
   /*flex-shrink: 0; Prevent shrinking when scrolling */
 }
 
+.tab-buttons {
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.tab-buttons:not(.active):hover {
+  background-color: #f3f3f3;
+  color: var(--button-bg2);
+}
+
 .menu-tab::-webkit-scrollbar {
   display: none; /* Hide scrollbar for Chrome & Safari */
 }
