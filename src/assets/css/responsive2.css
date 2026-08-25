@@ -494,15 +494,38 @@
   }
 
   .section__title {
-    font-size: 1.8rem;
+    font-size: 2.3rem;
+    margin-bottom: 3rem;
     font-weight: var(--font-bold);
   }
 
-  .grid-tabs{
+ .grid-tabs {
     display: grid;
-    grid-template-columns: 38rem 1fr;
-    grid-template-rows: 23rem;
-    column-gap: 40px;
+    grid-template-columns: 28rem 1fr; /* Reduce la imagen a 28rem para darle más aire a la columna de texto */
+    grid-template-rows: auto;
+    column-gap: 5rem;
+  }
+
+ /* 2. Subgrilla de tarjetas Requisitos y Paso a Paso */
+  .credit-details-grid {
+    display: grid;
+    grid-template-columns: 0.4fr .5fr; /* Asigna un 10% más de ancho a '¿Cómo solicitarlo?' para equilibrar ambos textos */
+    gap: 0.8rem;
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  .credit-detail-card {
+    padding: 0.9rem 1rem; /* Reduce ligeramente el padding interno para aprovechar mejor el área */
+  }
+
+  .step-list {
+    padding-left: 1rem; /* Reduce la sangría de los números en la lista */
+  }
+
+  .step-list li {
+    font-size: 0.82rem; /* Reduce sutilmente la fuente para evitar saltos de línea largos */
+    line-height: 1.35;
   }
 
   .section__content-tabs{
@@ -513,12 +536,14 @@
     padding-bottom: 1px;
   }
 
-  .tab-image-container > img {
-    width: 95%;
-    height: 95%;
-    object-fit: contain;
-    object-position: right;
-  };
+  .tab-image-container {
+    padding-left: 1.5rem; /* Crea el margen de respiración interno */
+    display: flex;
+    align-items: center;  /* Centra la imagen verticalmente */
+    justify-content: center;
+  }
+
+ 
   
   .tab-info-container{
     display: flex;

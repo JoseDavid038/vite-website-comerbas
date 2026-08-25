@@ -150,6 +150,95 @@
 }
 
 
+/* ==========================================
+   GRILLA Y TARJETAS DE DETALLE (Mobile First)
+   ========================================== */
+.credit-details-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+  margin-top: 0.5rem;
+}
+
+.credit-detail-card {
+  background-color: var(--white-color);
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+  padding: 1rem 1.2rem;
+  text-align: left;
+}
+
+.step-card {
+  background-color: #e8f7ee; /* Verde claro corporativo */
+  border-color: #00a650;
+}
+
+
+.detail-title {
+  color: var(--text-dark-blue);
+  font-size: 0.95rem;
+  font-weight: var(--font-bold);
+  margin-bottom: 0.9rem;
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+
+.detail-title i {
+  color: var(--button-bg2);
+  font-size: 1.1rem;
+}
+
+.detail-title i.ri-arrow-down-fill{
+  color: var(--primary-color); /* Aplica el verde corporativo de Comerbas */
+  font-size: 1.15rem;
+  display: inline-flex;
+  align-items: center;
+}
+
+
+.detail-sublist, 
+.step-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  padding-left: 0;
+}
+
+.detail-sublist li, 
+.step-list li {
+  font-size: 0.85rem;
+  color: var(--text-light-gray);
+  line-height: 1.4;
+}
+
+.detail-sublist li {
+  list-style: disc;
+  margin-left: 1.2rem;
+}
+
+.step-list li {
+  list-style: decimal;
+  margin-left: 1.2rem;
+  color: var(--text-dark-blue);
+}
+
+/* Botón adaptable al 100% en móvil */
+@media screen and (max-width: 767px) {
+  .container-button-services .button--services {
+    width: 100%;
+    min-height: 48px;
+  }
+}
+
+
+
+
+
+/* -------------- */
+
+
 .appliances, .services{
   background: var(--background-section);
 }
