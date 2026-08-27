@@ -955,8 +955,9 @@
   }
 
   .contact__content > p{
-    width: 600px;
+    width: auto;
     line-height: 1.5rem;
+    margin-block: 2rem;
   }
 
   .button--section{
