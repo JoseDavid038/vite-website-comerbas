@@ -375,6 +375,12 @@
     
   }
 
+  .swiper__img.index{
+    object-position: top;
+    position: relative;
+    top: -30px;
+  }
+
   .swiper__img.index.slide2{
     width: 48.125rem;
     height: auto;
@@ -382,6 +388,7 @@
     position: relative;
     object-fit: contain;
     object-position: center;
+    top: auto;
     
   }
 
