@@ -122,6 +122,7 @@
   font-size: var(--font-heading);
   font-weight: var(--font-extrabold);
   color: var(--text-dark-blue);
+  text-align: center;
 }
 
 .section__content-tabs.swiper-slide{
@@ -620,6 +621,7 @@ video{
   opacity: 1;
   visibility: visible;
   transition: opacity 0.25s ease, visibility 0.25s ease;
+
 }
 
 /* Estado oculto */
@@ -633,7 +635,7 @@ video{
 .modal-card {
   background-color: #ffffff;
   width: 100%; /* Ocupa el ancho disponible dentro del padding */
-  padding: 24px 20px;
+  padding: 20px 20px;
   border-radius: 16px;
   box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
   text-align: center;
@@ -641,6 +643,9 @@ video{
   /* Animación suave para touch devices */
   transform: scale(1);
   transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+
+  position: relative; /* Necesario para ubicar la X */
+  
 }
 
 .modal-overlay.hidden .modal-card {
@@ -677,6 +682,10 @@ video{
   text-align: center;
 }
 
+.imagen-modal{
+  margin-bottom: 1rem;
+}
+
 /* Ajuste del Botón Aceptar (Más pequeño e intrínseco al texto) */
 .modal-btn {
   background-color: #00a650;
@@ -703,6 +712,8 @@ video{
 /* Posicionamiento relativo para ubicar la X dentro de la tarjeta */
 .modal-card {
   position: relative; /* Necesario para ubicar la X */
+  padding: 20px 20px;
+  
 }
 
 /* Estilo para la X de cerrar */
@@ -771,7 +782,7 @@ video{
   font-size: 0.85rem;
   color: #556070; /* Texto secundario[cite: 1] */
   text-align: center;
-  margin-block: 24px;
+  margin-block: 18px;
   line-height: 1.4;
 }
 

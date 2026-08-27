@@ -501,7 +501,7 @@
 
  .grid-tabs {
     display: grid;
-    grid-template-columns: 28rem 1fr; /* Reduce la imagen a 28rem para darle más aire a la columna de texto */
+    grid-template-columns: 35rem 1fr; /* Reduce la imagen a 28rem para darle más aire a la columna de texto */
     grid-template-rows: auto;
     column-gap: 5rem;
   }
@@ -528,6 +528,8 @@
     line-height: 1.35;
   }
 
+
+
   .section__content-tabs{
     margin-bottom: 1px;
   }
@@ -539,7 +541,7 @@
   .tab-image-container {
     padding-left: 1.5rem; /* Crea el margen de respiración interno */
     display: flex;
-    align-items: center;  /* Centra la imagen verticalmente */
+    align-items: start;  /* Centra la imagen verticalmente */
     justify-content: center;
   }
 
@@ -570,6 +572,8 @@
   .section__subtitle-tabs{
     font-size: 1.8rem;
     font-weight: var(--font-extrabold);
+    text-align: right;
+    margin-right: 17rem;
   }
 
   .tab-empresas > h2,
@@ -1228,8 +1232,29 @@ video{
     column-gap: 40px;
     
   }
- 
+
+  .modal-card{
+    padding-top: 4.5rem;
+    padding-bottom: 1rem;
+  }
   
+  .logo.comerbas{
+    width: 18%;
+    position: absolute;
+    top: 10px;
+    left: 14px;
+    background: transparent;
+    border: none;
+    color: #8a94a6;
+    cursor: pointer;
+    padding: 6px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+  }
+
 
 }
 
@@ -1294,6 +1319,13 @@ video{
   .js-section-paragraph.ips{
     width: auto;
   }
+
+}
+
+@media (max-width: 480px) {
+  .imagen-modal{
+ display: none;
+}
 
 }
 

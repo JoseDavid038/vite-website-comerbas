@@ -37,8 +37,8 @@ function changeTitle(){
     titleForm.textContent = "Mejora la salud ocupacional en tu empresa";
     paragraphForm.textContent = "Contáctanos, estamos aquí para brindarte el mejor servicio.";
    } else if (path === "/" || path.endsWith("/") || path.includes("index.html")){
-    titleForm.textContent = "Estamos para ayudarte";
-    paragraphForm.textContent = "Contáctanos. Nos hace felices poder ayudarte en lo que necesites.";
+    titleForm.textContent = "¿Tienes preguntas? Estamos para ayudarte.";
+    paragraphForm.textContent = "Déjanos tus datos y un asesor de Comerbas revisará tu consulta y te responderá.";
    } else {
     titleForm.textContent = "Impulsa el bienestar de tu empresa";
     paragraphForm.textContent = "Contáctanos, estamos aquí para brindarte el mejor servicio.";
