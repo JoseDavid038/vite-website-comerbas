@@ -9,7 +9,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
       // 3. Capturamos los elementos del DOM
       // Seleccionamos TODOS los botones de crédito usando sus selectores
-      const creditTriggerBtns = document.querySelectorAll('#hero-credit-btn, .js-open-creditbonos-modal');
+      const creditTriggerBtns = document.querySelectorAll('#tab-credit-btn, .js-open-creditbonos-modal');
       const creditModal = document.getElementById('creditbonos-redirect-modal');
       const closebXBtn = document.getElementById('creditbonos-close-x-btn');
       const proceedBtn = document.getElementById('credit-proceed-btn');

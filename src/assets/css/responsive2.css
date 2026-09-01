@@ -561,6 +561,7 @@
   .tabs-text {
     font-size: 0.82rem; /* Reduce sutilmente la fuente para evitar saltos de línea largos */
     line-height: 1.35;
+    text-align: left;
 
   }
 
