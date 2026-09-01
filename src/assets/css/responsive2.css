@@ -158,7 +158,9 @@
 
 .section__content-tabs.swiper-slide{
   padding-inline: 1rem;
+
 }
+
 
 .container {
  
@@ -354,7 +356,7 @@
     border-top-left-radius: 25px;
     border-top-right-radius: 25px;
     width: 100%;
-    height: 32.5rem;
+    height: 26rem;
   }
 
   .swiper-image-container{
@@ -365,15 +367,15 @@
     width: 43.75rem;
   }
 
-  .swiper__img{
-    width: 41.875rem;
-    max-width: 100%;
-    position: relative;
-     /*left: -90px; Move image to overlap the text area */
-    object-fit: cover;
-    object-position: center;
-    
-  }
+  /* 3. Asegurar que las imágenes no se desborden ni se corten */
+.swiper__img {
+  width: 41.875rem;
+  max-width: 100%;
+  max-height: 26rem; /* NUEVO: Límite de altura igual al del contenedor */
+  position: relative;
+  object-fit: contain; /* Cambiado de cover a contain para que se adapte sin cortarse */
+  object-position: center;
+}
 
   .swiper__img.index{
     object-position: top;
@@ -398,7 +400,7 @@
     position: relative;
     object-fit: contain;
     object-position: center;
-    top: -80px;
+    top: -20px;
     left: 60px;
   }
 
@@ -408,7 +410,7 @@
     position: relative;
     object-fit: contain;
     object-position: center;
-    top: -50px;
+    top: -10px;
     left: 60px;
   }
 
@@ -439,6 +441,7 @@
     line-height: 1.8rem;
     font-weight: var(--font-medium);
   }
+
   
   .button__slider{
     padding: 1rem 1rem;
@@ -510,7 +513,7 @@
     display: grid;
     grid-template-columns: 35rem 1fr; /* Reduce la imagen a 28rem para darle más aire a la columna de texto */
     grid-template-rows: auto;
-    column-gap: 5rem;
+    column-gap: 2rem;
   }
 
  /* 2. Subgrilla de tarjetas Requisitos y Paso a Paso */
@@ -520,6 +523,26 @@
     gap: 0.8rem;
     width: 100%;
     box-sizing: border-box;
+  }
+
+  .exequial-details-grid {
+    display: grid;
+    grid-template-columns: 0.7fr; 
+    gap: 0.8rem;
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  .asistencia-text{
+     font-size: 0.95rem;
+     margin-bottom: 1rem;
+  }
+
+  .contact-grid{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    row-gap: .5rem;
+    font-size: 0.95rem;
   }
 
   .credit-detail-card {
@@ -535,6 +558,11 @@
     line-height: 1.35;
   }
 
+  .tabs-text {
+    font-size: 0.82rem; /* Reduce sutilmente la fuente para evitar saltos de línea largos */
+    line-height: 1.35;
+
+  }
 
 
   .section__content-tabs{
@@ -543,7 +571,10 @@
 
   .section__content-tabs.swiper-slide{
     padding-bottom: 1px;
+  
   }
+
+  
 
   .tab-image-container {
     padding-left: 1.5rem; /* Crea el margen de respiración interno */
@@ -560,6 +591,15 @@
     row-gap: 25px;
     padding-block: .1rem;
   }
+
+  .tab-info-container.tab-empresas{
+    max-width: 80%;
+  }
+
+  .img-tabs-empresas{
+    max-width: 80%;
+  }
+
 
   .section2{
     padding-block: .5rem;
@@ -579,7 +619,7 @@
   .section__subtitle-tabs{
     font-size: 1.8rem;
     font-weight: var(--font-extrabold);
-    text-align: right;
+    text-align: center;
     margin-right: 17rem;
   }
 
@@ -1305,19 +1345,33 @@ video{
     gap: 1rem; /* espacio entre columnas */
 }
 
+  .swiper-slide-hero.company {
+    display: grid;
+    grid-template-columns: minmax(20rem, 1.8fr) minmax(20rem, 1fr);
+    grid-template-rows: auto;
+    padding-inline: 2rem;
+    padding-top: 0.3rem;
+    position: relative;
+    gap: 1rem; /* espacio entre columnas */
+}
+
 .swiper__img.empresas{
     
     top: -50px;
-    left: 80px;
+    left: 50px;
   }
+
+
 
   .text__slider{
     font-size: 1.125rem;
-    max-width: 75%;
-    width: clamp(300px, 90vw, 590px);
+    max-width: 85%;
+    width: clamp(300px, 90vw, 1000px);
     line-height: 1.8rem;
     font-weight: var(--font-medium);
   }
+
+  
 
   .tab-info-container.optometria{
     width: auto;

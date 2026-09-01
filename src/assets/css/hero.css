@@ -6,9 +6,11 @@
 .swiper-slide{
   border-top-left-radius: 25px;
   border-top-right-radius: 25px;
-  padding-block: 4rem 1rem;
+  padding-block: 2.5rem 1rem;
   padding-inline: 1.3rem;
 }
+
+
 
 .swiper-slide-1, .swiper-slide-2, .swiper-slide-4{
   background-color: var(--background-slide-main);
@@ -20,12 +22,13 @@
 
 .swiper {
   width: 100%;
-  height: 630px;
+  height: 520px;
+  margin-top: 1rem;
 }
 
 
 .title__slider{
-  width: 90%;
+  width: 100%;
   margin-bottom: 20px;
   font-size: var(--font-heading);
   color: var(--primary-color);
@@ -49,23 +52,17 @@
 }
 
 .swiper__img{
-  width: 390px;
+  width: 85%;
   max-width: 400px;
-  height: 300px;
+  height: auto;
 }
 
 .swiper__img.index{
   object-fit: cover;
-  object-position: -30px -5px;
+  object-position: center;
 }
 
-.swiper__img.index.slide2{
-  width: 370px;
-  max-width: 400px;
-  height: 250px;
-  object-fit: contain;
-   object-position: -29px 40px;
-}
+
 
 
 
