@@ -619,6 +619,13 @@
   .section__subtitle-tabs{
     font-size: 1.8rem;
     font-weight: var(--font-extrabold);
+    text-align: right;
+    margin-right: 17rem;
+  }
+
+  .section__subtitle-tabs.company{
+    font-size: 1.8rem;
+    font-weight: var(--font-extrabold);
     text-align: center;
     margin-right: 17rem;
   }
