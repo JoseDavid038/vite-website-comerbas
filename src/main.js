@@ -11,7 +11,7 @@ import "./assets/js/swiper.js";
 import "./assets/js/contact-form.js";
 import "./assets/js/faqs.js";
 import "./assets/js/sections-fixed.js";
-// import "./assets/js/modal-main.js";
+import "./assets/js/modal-main.js";
 import "./assets/js/modal-credits.js";
 import "./assets/js/modal-bonos.js";
 
